@@ -15,6 +15,8 @@
 
 **IMPORTANT: IN ORDER TO SQUEEZE AS MUCH PERFORMANCE FOR SWITCH 1 AND 2 EMULATORS, DEVELOPMENT HAS FULLY SHIFTED TO CREATING A [NEW ARM RECOMPILER](https://github.com/pound-emu/ballistic) FROM THE GROUND UP. IF YOU ARE A COMPILER DEVELOPER PLEASE GIVE US YOUR SUPPORT**     
 
+**ALSO IMPORTANT: DEVELOPMENT HAS FULLY SHIFTED TO CREATING A [NEW ARM RECOMPILER](https://github.com/pound-emu/ballistic)**     
+
 Join the [**Pound Discord Server**](https://discord.gg/aMmTmKsVC7)!
 
 **Pound** is an early-stage emulator for the **Nintendo Switch 1 and hopefully Switch 2**, targeting **Windows**, **Linux** and **macOS** (
